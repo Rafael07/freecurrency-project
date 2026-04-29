@@ -1,0 +1,20 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.git
+ingestion/data/
+# Virtual environments
+.venv
+
+# Environment variables
+.env
+
+# Claude-generated files
+CLAUDE.md
+suggestions.md
+history.md
+context.md
